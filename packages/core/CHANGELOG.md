@@ -1,5 +1,11 @@
 # internal-platform
 
+## 4.9.6
+
+### Patch Changes
+
+- `sandbox` options accept readonly arrays, so a sandbox config shared between tasks can be declared `as const`. ([`8346618cfb5bc886b8bc08b7b2102bbc684d97ac`](https://github.com/triggerdotdev/trigger.dev/commit/8346618cfb5bc886b8bc08b7b2102bbc684d97ac))
+
 ## 4.9.5
 
 ### Patch Changes
